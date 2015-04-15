@@ -16,7 +16,7 @@ driver.close()
 
 ***
 #### FindElement
-POST	/session/:sessionId/element	Search for an element on the page, starting from the document root.
+POST	/session/:sessionId/element	Search for an element on the page, starting from the desktop root.
 
 See [[Finding Elements]] for supported strategies.
 
@@ -25,6 +25,22 @@ See [[Finding Elements]] for supported strategies.
 driver.find_element_by_id(id_)
 # find by Name
 driver.find_element_by_name(name)
+```
+
+***
+#### FindElements
+POST	/session/:sessionId/elements	Search for multiple elements on the page, starting from the desktop root.
+
+See [[Finding Elements]] for supported strategies.
+
+```py
+driver.find_elements_by_class_name('System.Windows.Controls.TextBlock')
+driver.find_elements_by_tag_name('System.Windows.Controls.TextBlock')
+
+# find by AutomationProperties.AutomationId
+driver.find_elements_by_id(id_) 
+# find by Name
+driver.find_elements_by_name(name)
 ```
 
 ***
@@ -37,6 +53,16 @@ See [[Finding Elements]] for supported strategies.
 parent = find_element_by_name(name1)
 parent.find_element_by_id(id_)
 # see FindElement above
+```
+
+***
+#### FindChildElements
+POST	/session/:sessionId/element/:id/elements	Search for multiple elements on the page, starting from the identified element.
+
+```py
+parent = find_element_by_name(name1)
+parent.find_elements_by_name(name2)
+# see FindElements above
 ```
 
 ***
