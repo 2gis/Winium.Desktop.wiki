@@ -108,7 +108,7 @@ element.clear()
 
 ***
 #### GetElementAttribute
-GET	/session/:sessionId/element/:id/attribute/:name	Get the value of an element's attribute. Supported attributes it is [Automation Properties](https://msdn.microsoft.com/en-us/library/ms752056(v=vs.110).aspx) from AutomationElementIdentifiers class.
+GET	/session/:sessionId/element/:id/attribute/:name	Get the value of an element's attribute. Supported attributes it is automation properties from [AutomationElementIdentifiers](https://msdn.microsoft.com/en-us/library/system.windows.automation.automationelementidentifiers(v=vs.110).aspx) class.
 
 ```py
 # get by full property name
