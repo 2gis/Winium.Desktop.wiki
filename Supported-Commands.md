@@ -14,6 +14,7 @@ DELETE	/session/:sessionId/window	Close the associated application.
 driver.close()
 ```
 
+***
 #### FindElement
 POST	/session/:sessionId/element	Search for an element on the page, starting from the document root.
 
@@ -46,9 +47,27 @@ POST	/session/:sessionId/element/:id/click	Click on an element.
 element.click()
 ```
 
+***
 #### GetElementText
 GET	/session/:sessionId/element/:id/text	Returns the visible text for the element.
 
 ```py
 element.text
+```
+
+***
+#### SendKeysToElement
+POST	/session/:sessionId/element/:id/value	Send a sequence of key strokes to an element.
+
+```py
+element.send_keys(text)
+```
+
+***
+#### SendKeysToActiveElement
+POST	/session/:sessionId/keys	Send a sequence of key strokes to active element.
+
+```py
+action = ActionChains(driver)
+action.send_keys(text)
 ```
