@@ -45,3 +45,10 @@ POST	/session/:sessionId/element/:id/click	Click on an element.
 ```py
 element.click()
 ```
+
+#### GetElementText
+GET	/session/:sessionId/element/:id/text	Returns the visible text for the element.
+
+```py
+element.text
+```
