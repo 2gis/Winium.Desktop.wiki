@@ -97,3 +97,22 @@ POST	/session/:sessionId/keys	Send a sequence of key strokes to active element.
 action = ActionChains(driver)
 action.send_keys(text)
 ```
+
+***
+#### ClearElementText
+POST	/session/:sessionId/element/:id/clear	Clear a text the element.
+
+```py
+element.clear()
+```
+
+***
+#### GetElementAttribute
+GET	/session/:sessionId/element/:id/attribute/:name	Get the value of an element's attribute. Supported attributes it is [Automation Properties](https://msdn.microsoft.com/en-us/library/ms752056(v=vs.110).aspx) from AutomationElementIdentifiers class.
+
+```py
+# get by full property name
+element.get_attribute('IsEnabledProperty')
+# get by short property name
+element.get_attribute('IsEnabled')
+```
