@@ -60,7 +60,10 @@ namespace ConsoleApplication
             var window = driver.FindElementByClassName("CalcFrame");
             var viewMenuItem = window.FindElement(By.Id("MenuBar")).FindElement(By.Name("View"));
 
+            viewMenuItem.Click();
             viewMenuItem.FindElement(By.Name("Scientific")).Click();
+
+            viewMenuItem.Click();
             viewMenuItem.FindElement(By.Name("History")).Click();
 
             window.FindElement(By.Id("132")).Click(); // 2
