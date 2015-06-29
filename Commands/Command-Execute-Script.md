@@ -3,11 +3,13 @@ Supported scripts
 
 ### Simulate input
 Script starting with "input:" prefix supports following commands:
-* `ctrl_click` - simulate pressing key combo ctrl+click
+* `ctrl_click` - simulate pressing key combo ctrl+click. Script argument:
+ * `element` - element on element on which simulated
 
 Examples
 ```python
-self.driver.execute_script("input: ctrl_click")
+element = self.driver.find_element_by_id("ClickedElement")
+self.driver.execute_script("input: ctrl_click", element)
 ```
 
 ### Use UI Automation Patterns on element
