@@ -2,6 +2,7 @@
 - [app](#app)
 - [launchDelay](#launchdelay)
 - [debugConnectToRunningApp](#debugconnecttorunningapp)
+- [keyboardSimulator](#keyboardsimulator)
 
 #### app ####
 The absolute local path to an `.exe` file to be started. Note that this capability is not required if `debugConnectToRunningApp` is specified.
@@ -21,3 +22,10 @@ e.g., `0` (default)
 If `true`, then application starting step are skipped.
 
 e.g., `true` or `false` (default)
+
+***
+
+#### keyboardSimulator ####
+Keyboard simulator type.
+
+e.g., `BasedOnWindowsFormsSendKeysClass` or `BasedOnInputSimulatorLib` (default)
