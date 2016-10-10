@@ -1,5 +1,6 @@
 ### Table of Contents ###
 - [app](#app)
+- [args](#args)
 - [launchDelay](#launchdelay)
 - [debugConnectToRunningApp](#debugconnecttorunningapp)
 - [keyboardSimulator](#keyboardsimulator)
@@ -8,6 +9,13 @@
 The absolute local path to an `.exe` file to be started. Note that this capability is not required if `debugConnectToRunningApp` is specified.
 
 e.g., `C:\test\app.exe`
+
+***
+
+#### args ####
+Sets the set of command-line arguments to use when starting the application.
+
+e.g., `-port 345 -name jora`
 
 ***
 
