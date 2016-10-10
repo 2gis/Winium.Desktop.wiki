@@ -5,6 +5,8 @@ Supported scripts
 Script starting with "input:" prefix supports following commands:
 * `ctrl_click` - simulate pressing key combo ctrl+click. Script argument:
  * `element` - element on element on which simulated
+* `brc_click` - simulate pressing click to element center (by bounding rectangle). Script argument:
+ * `element` - element on element on which simulated
 
 Examples
 ```python
