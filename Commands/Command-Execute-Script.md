@@ -16,7 +16,7 @@ self.driver.execute_script("input: ctrl_click", element)
 
 ### Use UI Automation Patterns on element
 Script starting with "automation:" prefix supports following commands:
-* `ValuePattern.SetValue` - sets property on elemenet to specified value. Script argument:
+* `ValuePattern.SetValue` - sets property on element to specified value. Script argument:
  * `element` - element on wich attribute will be set
  * `value` - value to be set
  
